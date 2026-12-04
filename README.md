@@ -17,7 +17,7 @@
 ---
 
 <p align="center">
-  <img src="docs/screenshots/ext_default.jpg" alt="Bengaluru 3D — Golden hour over Vidhana Soudha, Cubbon Park, and central Bengaluru" width="100%">
+  <img src="docs/screenshots/showcase_day_central_kn.jpg" alt="Bengaluru 3D — Daytime view of Bengaluru Central with Kannada labels, Cubbon Park, Vidhana Soudha, and Chinnaswamy Stadium at 60 FPS" width="100%">
 </p>
 
 ## Why Bengaluru 3D?
@@ -44,7 +44,11 @@ Navigation maps give you turn-by-turn directions on opaque tiles. **Bengaluru 3D
 | **Web Deployment** | **6,385 files** (`311 MiB`) | Largest file `5.8 MiB` (`metro.json`), within Cloudflare Pages limits (`20,000` files / `25 MiB`) |
 
 <p align="center">
-  <img src="docs/screenshots/ext_devanahalli.jpg" alt="Bengaluru 3D — Devanahalli Fort and Devanahalli Chikka Amani Kere lake shader" width="100%">
+  <img src="docs/screenshots/showcase_golden_lalbagh.jpg" alt="Bengaluru 3D — Golden hour over Lalbagh Botanical Garden and Lalbagh Tank water shader" width="100%">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/showcase_night_rajajinagar.jpg" alt="Bengaluru 3D — Night view over Rajajinagar and Brigade Gateway with procedural window lighting, road traffic, and Kannada labels" width="100%">
 </p>
 
 ---
