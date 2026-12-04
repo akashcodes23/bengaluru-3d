@@ -1,0 +1,43 @@
+{
+  "total_footprints": 1727048,
+  "chunk_count": 2769,
+  "c_file_count": 2740,
+  "sample_20_sha256": {
+    "c_-10_-1.json": "f2e67fcf0f6bbd0dfe2dee63be55b7f2c95fbf3d97931b8daad6c48bf9a4da98",
+    "c_-10_-10.json": "fb2050a03451d611dc794ac42b433072d4947ed967c80b238a9e444f764d2283",
+    "c_-10_-11.json": "ffc0f667e0abd52a919f786998775d664a413dae0691564afc187889752f3c6a",
+    "c_-10_-12.json": "e8ee69a912a2bba67e67cbea57b2620df26587096cee27a01cbf533de7b91c67",
+    "c_-10_-13.json": "1d74126c7597d0c9aa727741d4f89802df0c4aab4eebc14b764495a969d075e0",
+    "c_-10_-14.json": "87d2dc5e36334492f48565817a70f4ba077ce3cbb4354716a29cd78b228d8b4a",
+    "c_-10_-15.json": "da6f9864003a3801eac06ab2ebb6b7a0e097d3ae3444eba2ca57b0acb7c1a77d",
+    "c_-10_-16.json": "75e6b0b90ed55b7d13b083cd65772a10c8f7abf57c346c47a271b87de878ae73",
+    "c_-10_-17.json": "c2aa31cdf9e21f8b99c0df4288a11d809de72f395de08497548046781dee33b7",
+    "c_-10_-18.json": "87c033d33929c463de4e15c2044f2c784c6f1f9b9bcc2fe2dce9825df3cd84bd",
+    "c_-10_-19.json": "f9c5a1114e82cfd06cc531de00129a7f0c4a3a65ac69e5ea73823441b9109be2",
+    "c_-10_-2.json": "915ade14c65fed1a846ce33935ab8682ed5159cad946a2d597038340ac9d7863",
+    "c_-10_-20.json": "ee3cfde8a097fe56440b918ae98d951ddb683afe348fedabb6654f96ee92622e",
+    "c_-10_-21.json": "7ef3895035e56c4cd4dd500a02a5038d9eb675a883488efb90c4e55118b6549e",
+    "c_-10_-22.json": "590c841a48966f4adecba134c5610be2d8489b878d009bf53c7c9f2f445abc33",
+    "c_-10_-23.json": "ba58d825af9300f6dc7528b5f3271420cd03d39c7f69ac02152079e29a7ec991",
+    "c_-10_-24.json": "0452f181d6ef8773fe357f2dd352deb9f70e8af18669c6cf71a9535fb45147f9",
+    "c_-10_-3.json": "b202e6f76b7a188c607750da2813bec1f70151b7551d7906b2371edaf17d9fe3",
+    "c_-10_-4.json": "ac9132bf544b7c79c550a593ffa23fe5ded6c699cf8c95736e46b1ac636dc84e",
+    "c_-10_-5.json": "faaf61d59bc9f2a9a972399798a30c2a2ddf61e33f2afb324827e73cba1e21ac"
+  },
+  "heightSourceCounts": {
+    "tagged": 1056,
+    "floors": 12711,
+    "guess": 4994,
+    "raster": 1707824,
+    "verified landmark": 3,
+    "tag rejected": 228,
+    "OSM tag, unverified": 232
+  },
+  "metro_summary": {
+    "operational_route_km": 102.79,
+    "unique_operational_stations": 88,
+    "tracks": 269,
+    "stations": 176
+  },
+  "manifest_size_bytes": 574356
+}
