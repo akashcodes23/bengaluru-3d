@@ -235,9 +235,10 @@ export class PlaceLabelsManager {
       const sy = (-proj.y * 0.5 + 0.5) * h;
       if (sx < 40 || sx > w - 40 || sy < 40 || sy > h - 40) return;
 
-      let text = (this.kannadaEnabled && item.name_kn) ? item.name_kn : item.name;
-      if (this.kannadaEnabled && item.name_kn && this.hasMissingGlyphs(item.name_kn)) {
-        text = item.name;
+      let text = item.name;
+      if (this.kannadaEnabled) {
+        if (!item.name_kn || this.hasMissingGlyphs(item.name_kn)) return;
+        text = item.name_kn;
       }
       candidates.push({ item, text, wy, sx, sy, dist });
     };

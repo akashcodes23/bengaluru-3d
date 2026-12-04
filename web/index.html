@@ -1744,6 +1744,7 @@
     console.log("ALIASED_POINT_SIZE_RANGE:", pointSizeRange);
 
     const controls = new OrbitControls(camera, renderer.domElement);
+    renderer.domElement.style.touchAction = "none";
     controls.target.set(0, 0, 0);
     controls.enableDamping = true;
     controls.dampingFactor = 0.06;
@@ -5241,17 +5242,28 @@
 
       const hud = document.querySelector("#metro-ride-hud");
       if (hud) hud.style.display = "flex";
+      if (activeRideTrain?.group) activeRideTrain.group.visible = false;
+      const layersPanel = document.getElementById("layers-panel");
+      if (layersPanel) layersPanel.classList.remove("mobile-open");
+      const mobToggle = document.getElementById("mobile-panel-toggle");
+      if (mobToggle) mobToggle.style.display = "none";
+      const metroTip = document.getElementById("metro-tooltip");
+      if (metroTip) metroTip.style.display = "none";
       setRideSpeed(1);
       updateTrainRideCamera();
+      refreshChunkSet();
     }
     window.startTrainRide = startTrainRide;
 
     function exitTrainRide() {
       if (!activeRideTrain) return;
+      if (activeRideTrain.group) activeRideTrain.group.visible = true;
       activeRideTrain = null;
       window.activeRideTrain = null;
       const hud = document.querySelector("#metro-ride-hud");
       if (hud) hud.style.display = "none";
+      const mobToggle = document.getElementById("mobile-panel-toggle");
+      if (mobToggle) mobToggle.style.display = "";
       const overlay = document.querySelector("#metro-tunnel-overlay");
       if (overlay) {
         overlay.style.opacity = "0";
@@ -5301,6 +5313,8 @@
       camera.position.set(st.pos.x, eyeY, st.pos.z);
       camera.up.set(0, 1, 0);
       camera.lookAt(stAhead.pos.x, lookY, stAhead.pos.z);
+      controls.target.set(stAhead.pos.x, lookY, stAhead.pos.z);
+      clipUniforms.uClipCenter.value.set(st.pos.x, st.pos.z);
 
       const dirX = stAhead.x - st.x;
       const dirY = stAhead.y - st.y;
@@ -5368,7 +5382,7 @@
     const tempStationScreenPos = new THREE.Vector3();
 
     window.addEventListener("pointermove", event => {
-      if (!metroGroup.visible || !metroStationsData || !metroStationsData.length) {
+      if (event.pointerType === "touch" || activeRideTrain || !metroGroup.visible || !metroStationsData || !metroStationsData.length) {
         if (metroTooltip) metroTooltip.style.display = "none";
         return;
       }
