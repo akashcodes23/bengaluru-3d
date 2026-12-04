@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="web/logo-lockup.svg" alt="Bengaluru 3D — Built from open map data" width="520">
+  <img src="../web/logo-lockup.svg" alt="Bengaluru 3D — Built from open map data" width="520">
 </p>
 
 # Bengaluru 3D
@@ -164,4 +164,4 @@ The guided tours engine offers automated, cinematic flyovers through Bengaluru:
 
 ---
 
-For historical development logs, mathematical proofs, and verification reports, see [docs/BUILD_LOG.md](docs/BUILD_LOG.md).
+For historical development logs, mathematical proofs, and verification reports, see [BUILD_LOG.md](BUILD_LOG.md).
